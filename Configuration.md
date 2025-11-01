@@ -264,6 +264,6 @@ To share settings across machines:
 ## See Also
 
 - [Getting Started](Getting-Started) - Initial setup
-- [.sptids File Format](SPTIDS-File-Format) - Custom item configuration
+- [.sptids File Format Guide](.sptids-File-Format-Guide) - Custom item configuration
 - [Troubleshooting](Troubleshooting) - Problem solving
 - [FAQ](FAQ) - Common questions
