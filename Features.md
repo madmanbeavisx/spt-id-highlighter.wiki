@@ -125,7 +125,7 @@ Define your own items, quests, traders, and more using simple JSON files.
 | **LOCATION** | Name, ShortName, Id, EscapeTimeLimit, Insurance, AirdropChance, BossSpawns |
 | **CUSTOMIZATION** | Name, ShortName, Description, BodyPart, Sides, IntegratedArmorVest, AvailableAsDefault, PrefabPath |
 
-See [.sptids File Format](SPTIDS-File-Format) for complete documentation.
+See [.sptids File Format Guide](.sptids-File-Format-Guide) for complete documentation.
 
 ## ⚡ MongoDB ID Generator
 
@@ -257,6 +257,6 @@ Have a feature request? [Open an issue](https://github.com/MadManBeavis/spt-id-h
 ## See Also
 
 - [Getting Started](Getting-Started) - Installation and first steps
-- [.sptids File Format](SPTIDS-File-Format) - Complete format reference
-- [MongoDB ID Generator](MongoDB-ID-Generator) - Detailed generator guide
+- [.sptids File Format Guide](.sptids-File-Format-guide) - Complete format reference
+- [MongoDB ID Generator](Mongo-ID-Generator) - Detailed generator guide
 - [Configuration](Configuration) - Customization options
