@@ -9,7 +9,7 @@ MongoDB ObjectIDs are 24-character hexadecimal strings used throughout SPT to un
 **Windows/Linux:** `Ctrl+Shift+Alt+W`
 **macOS:** `Cmd+Shift+Alt+W`
 
-I will make an update to be able to change this, asI've already had a request for this.
+I will make an update to be able to change this, as I've already had a request for this.
 
 ## Usage
 
