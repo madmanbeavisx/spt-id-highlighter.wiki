@@ -285,7 +285,7 @@ The plugin will use the language you've selected in settings.
 
 ## Next Steps
 
-- Read the **[.sptids File Format](SPTIDS-File-Format)** guide for complete format documentation
+- Read the **[.sptids File Format Guide](.sptids-File-Format-Guide)** for complete format documentation
 - Learn about all **[Features](Features)** available in the plugin
 - Check out **[Troubleshooting](Troubleshooting)** if you encounter issues
 - Browse the **[FAQ](FAQ)** for common questions
@@ -294,6 +294,6 @@ The plugin will use the language you've selected in settings.
 
 - Check the [Troubleshooting](Troubleshooting) page
 - Look at [FAQ](FAQ)
-- [Open an issue](https://github.com/MadManBeavis/spt-id-highlighter/issues) on GitHub
+- [Open an issue](https://github.com/madmanbeavisx/spt-id-highlighter/issues) on GitHub
 
 Happy modding! 🎮
