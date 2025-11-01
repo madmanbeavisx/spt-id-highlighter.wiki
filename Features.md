@@ -252,7 +252,7 @@ Features planned for future releases:
 - [ ] .sptids file validation and linting
 - [ ] Auto-import from SPT server database
 
-Have a feature request? [Open an issue](https://github.com/MadManBeavis/spt-id-highlighter/issues)!
+Have a feature request? [Open an issue](https://github.com/madmanbeavisx/spt-id-highlighter/issues)!
 
 ## See Also
 
