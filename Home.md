@@ -76,4 +76,4 @@ Contributions are welcome! Please see our [Contributing Guide](Contributing) for
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/MadManBeavis/spt-id-highlighter/blob/master/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/madmanbeavisx/spt-id-highlighter/blob/master/LICENSE) file for details.
