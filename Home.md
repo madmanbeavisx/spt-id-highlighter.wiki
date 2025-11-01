@@ -66,9 +66,9 @@ Define custom items:
 
 ## Community
 
-- [Report Issues](https://github.com/MadManBeavis/spt-id-highlighter/issues)
-- [Request Features](https://github.com/MadManBeavis/spt-id-highlighter/issues/new)
-- [View Changelog](https://github.com/MadManBeavis/spt-id-highlighter/releases)
+- [Report Issues](https://github.com/madmanbeavisx/spt-id-highlighter/issues)
+- [Request Features](https://github.com/madmanbeavisx/spt-id-highlighter/issues/new)
+- [View Changelog](https://github.com/madmanbeavisx/spt-id-highlighter/releases)
 
 ## Contributing
 
