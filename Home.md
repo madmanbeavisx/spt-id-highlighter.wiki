@@ -6,7 +6,7 @@ Welcome to the SPT ID Highlighter wiki! This plugin provides intelligent highlig
 
 - **[Getting Started](Getting-Started)** - Installation and first steps
 - **[Features](Features)** - Complete feature overview
-- **[.sptids File Format Guide](sptids-File-Format-Guide)** - Custom item definition guide
+- **[.sptids File Format Guide](.sptids-File-Format-Guide)** - Custom item definition guide
 - **[MongoDB ID Generator](MongoDB-ID-Generator)** - Generate valid IDs instantly
 - **[Configuration](Configuration)** - Customize the plugin
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
