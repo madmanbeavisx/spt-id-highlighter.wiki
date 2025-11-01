@@ -1,5 +1,3 @@
-# Features
-
 SPT ID Highlighter provides a comprehensive set of features to enhance your SPT modding workflow.
 
 ## 🔍 Automatic ID Detection
