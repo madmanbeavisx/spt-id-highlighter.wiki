@@ -285,7 +285,7 @@ If you're unsure how many IDs you need, generate one extra. It's easier to delet
 **Problem:** Generated ID is too long/short
 **Solution:**
 - This shouldn't happen - IDs are always 24 characters
-- If you see a different length, please [report an issue](https://github.com/MadManBeavis/spt-id-highlighter/issues)
+- If you see a different length, please [report an issue](https://github.com/madmanbeavisx/spt-id-highlighter/issues)
 
 ### Selection Issues
 
