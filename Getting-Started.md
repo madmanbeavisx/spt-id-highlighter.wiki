@@ -15,7 +15,7 @@ Welcome! This guide will help you get up and running with SPT ID Highlighter in 
 
 ### Manual Installation
 
-1. Download the latest release from [GitHub Releases](https://github.com/MadManBeavis/spt-id-highlighter/releases)
+1. Download the latest release from [GitHub Releases](https://github.com/madmanbeavisx/spt-id-highlighter/releases)
 2. Go to **Settings/Preferences → Plugins**
 3. Click the gear icon ⚙️ → **Install Plugin from Disk...**
 4. Select the downloaded `.zip` file
