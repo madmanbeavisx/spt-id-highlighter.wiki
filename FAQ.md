@@ -47,7 +47,7 @@ See [Getting Started](Getting-Started) for detailed instructions.
 
 ### Can I install it manually?
 
-Yes! Download the `.zip` file from [GitHub Releases](https://github.com/MadManBeavis/spt-id-highlighter/releases) and install via **Settings → Plugins → ⚙️ → Install Plugin from Disk**.
+Yes! Download the `.zip` file from [GitHub Releases](https://github.com/madmanbeavisx/spt-id-highlighter/releases) and install via **Settings → Plugins → ⚙️ → Install Plugin from Disk**.
 
 ### Do I need to configure anything?
 
@@ -83,7 +83,7 @@ Depends on the item type:
 
 ### Can I add custom items?
 
-Yes! Create a `.sptids` file in your project with custom item definitions. See [.sptids File Format](SPTIDS-File-Format) for details.
+Yes! Create a `.sptids` file in your project with custom item definitions. See [.sptids File Format Guide](.sptids-File-Format-Guide) for details.
 
 ### How do I generate MongoDB IDs?
 
@@ -213,7 +213,7 @@ Check:
 
 ### Is the plugin open source?
 
-Yes! The source code is available on [GitHub](https://github.com/MadManBeavis/spt-id-highlighter).
+Yes! The source code is available on [GitHub](https://github.com/madmanbeavisx/spt-id-highlighter).
 
 ### Can I contribute?
 
@@ -225,7 +225,7 @@ Absolutely! See the [Contributing](Contributing) guide for details on:
 
 ### How do I report a bug?
 
-[Open an issue on GitHub](https://github.com/MadManBeavis/spt-id-highlighter/issues/new) with:
+[Open an issue on GitHub](https://github.com/madmanbeavisx/spt-id-highlighter/issues/new) with:
 - Description of the problem
 - Steps to reproduce
 - IDE and plugin version
@@ -233,7 +233,7 @@ Absolutely! See the [Contributing](Contributing) guide for details on:
 
 ### Can I request a feature?
 
-Yes! [Open a feature request](https://github.com/MadManBeavis/spt-id-highlighter/issues/new) on GitHub.
+Yes! [Open a feature request](https://github.com/madmanbeavisx/spt-id-highlighter/issues/new) on GitHub.
 
 ### How often is the plugin updated?
 
@@ -247,7 +247,7 @@ Updates are released as needed for:
 
 ### Does it work with the latest SPT version?
 
-The plugin is updated regularly to stay current with SPT releases. Check [releases](https://github.com/MadManBeavis/spt-id-highlighter/releases) for the latest version.
+The plugin is updated regularly to stay current with SPT releases. Check [releases](https://github.com/madmanbeavisx/spt-id-highlighter/releases) for the latest version.
 
 ### What if I'm using an older SPT version?
 
@@ -316,15 +316,15 @@ Simply share your `.sptids` file. Anyone with the plugin can use it by placing i
 1. Check this [FAQ](FAQ)
 2. Read [Troubleshooting](Troubleshooting)
 3. Review [Getting Started](Getting-Started)
-4. [Open an issue](https://github.com/MadManBeavis/spt-id-highlighter/issues) on GitHub
+4. [Open an issue](https://github.com/madmanbeavisx/spt-id-highlighter/issues) on GitHub
 
 ### Is there a community Discord/forum?
 
-For SPT general help, check the [SPT community forums](https://dev.sp-tarkov.com/). For plugin-specific issues, use [GitHub Issues](https://github.com/MadManBeavis/spt-id-highlighter/issues).
+For SPT general help, check the [SPT community forums](https://dev.sp-tarkov.com/). For plugin-specific issues, use [GitHub Issues](https://github.com/madmanbeavisx/spt-id-highlighter/issues).
 
 ### How can I support the project?
 
-- ⭐ Star the [GitHub repository](https://github.com/MadManBeavis/spt-id-highlighter)
+- ⭐ Star the [GitHub repository](https://github.com/madmanbeavisx/spt-id-highlighter)
 - 🐛 Report bugs
 - 💡 Suggest features
 - 📝 Improve documentation
@@ -344,12 +344,12 @@ Upcoming features:
 
 ### Can I suggest a feature?
 
-Yes! [Open a feature request](https://github.com/MadManBeavis/spt-id-highlighter/issues/new) on GitHub.
+Yes! [Open a feature request](https://github.com/madmanbeavisx/spt-id-highlighter/issues/new) on GitHub.
 
 ### When will [feature] be added?
 
-Check the [GitHub Issues](https://github.com/MadManBeavis/spt-id-highlighter/issues) page for feature status and roadmap.
+Check the [GitHub Issues](https://github.com/madmanbeavisx/spt-id-highlighter/issues) page for feature status and roadmap.
 
 ---
 
-**Question not answered?** [Ask on GitHub](https://github.com/MadManBeavis/spt-id-highlighter/issues/new)!
+**Question not answered?** [Ask on GitHub](https://github.com/madmanbeavisx/spt-id-highlighter/issues/new)!
