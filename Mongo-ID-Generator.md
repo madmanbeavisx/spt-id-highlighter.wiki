@@ -309,6 +309,6 @@ If you're unsure how many IDs you need, generate one extra. It's easier to delet
 ## See Also
 
 - [Getting Started](Getting-Started) - Basic usage guide
-- [.sptids File Format](SPTIDS-File-Format) - How to use generated IDs
+- [.sptids File Format Guide](.sptids-File-Format-Guide) - How to use generated IDs
 - [FAQ](FAQ) - Common questions
 - [Troubleshooting](Troubleshooting) - Problem solving
